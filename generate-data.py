@@ -4,7 +4,7 @@ import json, os, glob, yaml, datetime
 
 INVESTORS_DIR = os.path.expanduser("~/.openclaw/workspace/investors")
 WORKSPACE_DIR = os.path.expanduser("~/.openclaw/workspace")
-OUTPUT_DIR = os.path.expanduser("~/.openclaw/workspace/apps/mission-control-static/public/data")
+OUTPUT_DIR = os.path.expanduser("~/.openclaw/workspace/apps/mission-control-static/docs/data")
 
 def parse_yaml_front(text):
     """Parse YAML frontmatter or plain YAML from a file."""
